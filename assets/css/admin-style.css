@@ -1,0 +1,82 @@
+/* assets/css/admin-style.css */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f7f6;
+}
+
+.header-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #ee4d2d;
+    margin: 0;
+    font-weight: bold;
+}
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: bold;
+    color: white;
+    display: inline-block;
+    min-width: 85px;
+    text-align: center;
+}
+
+.yes {
+    background: #28a745;
+}
+
+.no {
+    background: #dc3545;
+}
+
+.k-grid {
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- PHẦN CẬP NHẬT MỚI ĐỂ CĂN GIỮA --- */
+
+/* 1. Căn giữa chữ ở tiêu đề (Header) */
+.k-grid-header th.k-header {
+    font-weight: bold;
+    color: #333;
+    text-align: center !important;
+    /* Căn giữa chữ tiêu đề */
+    vertical-align: middle !important;
+}
+
+/* 2. Căn giữa nội dung trong tất cả các ô dữ liệu (Cells) */
+.k-grid td {
+    text-align: center !important;
+    /* Căn giữa nội dung ô */
+    vertical-align: middle !important;
+    /* Căn giữa theo chiều dọc */
+}
+
+/* 3. Đảm bảo các nút bấm và badge cũng nằm giữa ô */
+.k-grid td .k-button,
+.k-grid td .status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- GIỮ NGUYÊN CÁC STYLE NÚT BẤM CŨ --- */
+.k-button-solid-success {
+    background-color: #28a745 !important;
+    border-color: #28a745 !important;
+    color: white !important;
+}
+
+.k-i-check-outline {
+    margin-right: 5px;
+}
